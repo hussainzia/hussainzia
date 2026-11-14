@@ -50,7 +50,7 @@
 | Project | What it is | Built with |
 |---------|------------|------------|
 | 🐍 [**Python Mini Projects**](https://github.com/Hussain1847/python-mini-projects) | 8 Python mini-projects (Hangman, Password Generator, Data Explorer and more) that run in Google Colab | Python, pandas, matplotlib |
-| ⭐ [**Star Classes Website**](https://github.com/Hussain1847/aptech-coursework/tree/main/Aptech/E-Project%20Star%20Classes/Project) | Responsive website for a coaching academy: courses, faculty, contact form and map | HTML, CSS, Bootstrap 5 |
+| ⭐ [**Star Classes Website**](https://github.com/Hussain1847/aptech-coursework/tree/main/Aptech/E-Project%20Star%20Classes/Project) | Responsive website for a coaching academy: courses, faculty, contact form and map. [**Live demo**](https://hussain1847.github.io/aptech-coursework/Aptech/E-Project%20Star%20Classes/Project/) | HTML, CSS, Bootstrap 5 |
 | ✊ [**Rock Paper Scissors**](https://github.com/Hussain1847/aptech-coursework/tree/main/Aptech/js/rock%2Cpaper%2Csciessor) | Browser game with a scoreboard and animated results | HTML, CSS, JavaScript |
 | 📚 [**Coursework Archive**](https://github.com/Hussain1847/aptech-coursework) | Everything from my Aptech course: HTML, CSS, JavaScript, Bootstrap, PHP and Dart | Web stack |
 
