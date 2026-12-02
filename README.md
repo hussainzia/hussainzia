@@ -1,72 +1,124 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Hi%2C%20I'm%20Hussain%20Zia%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Hi, I'm Hussain Zia" />
+  <img src="assets/banner.svg" alt="Hussain Zia, Mechatronics Engineering Student" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/hussainzia">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=520&lines=Mechatronics+Engineering+Student;Embedded+Systems+%C2%B7+Robotics+%C2%B7+Automation;Python+%26+AI+Learner+%40+PIAIC;Engineering+a+smarter+tomorrow" alt="Mechatronics Engineering Student · Embedded Systems · Robotics · Automation" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://hussainzia.github.io/"><img src="https://img.shields.io/badge/Website-hussainzia.github.io-1e9bff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://hussainzia.github.io/"><img src="https://img.shields.io/badge/Website-hussainzia.github.io-1E8BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/hussain-zia-24470a265"><img src="https://img.shields.io/badge/LinkedIn-Hussain%20Zia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:hussainzia1847h@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:hussainzia1847h@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-27C6FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hussainzia&label=Profile%20views&color=2563eb&style=flat" alt="Profile views" />
-  <a href="https://github.com/hussainzia?tab=followers"><img src="https://img.shields.io/github/followers/hussainzia?label=Followers&style=flat&color=2563eb" alt="Followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=hussainzia&label=Profile%20views&color=1E8BFF&style=flat" alt="Profile views" />
+  <a href="https://github.com/hussainzia?tab=followers"><img src="https://img.shields.io/github/followers/hussainzia?label=Followers&style=flat&color=1E8BFF" alt="Followers" /></a>
 </p>
 
 ---
 
-## 💫 About Me
+## 🤖 About me
 
-- 🤖 I'm a **Mechatronics Engineering student** from Karachi, focused on **embedded systems, robotics and intelligent automation**.
-- 🔭 I build websites with **HTML, CSS, JavaScript and Bootstrap**, and write **Python** for small tools and games.
-- 🌱 I'm learning **modern AI with Python** at PIAIC and **web development** at Aptech.
-- 🗄️ I also work with **PHP, MySQL and SQL Server** on the back end.
-- 🤝 I'd like to collaborate on creative projects, and I'm always happy to learn from other developers.
-- 💬 Ask me about **front-end basics, responsive layouts and beginner Python projects**.
+I'm a mechatronics engineering student at **Bahria University, Karachi**. I build machines that sense, think and move: robot arms that see with a camera, robot cars, solar trackers and smart IoT systems, from the CAD model and circuit to the firmware and the phone app that controls them.
 
-## 🛠️ Tech Stack
+- ⚙️ **Focus:** robotics, intelligent automation and embedded systems
+- 🧠 **Learning:** modern AI with Python at PIAIC, web development at Aptech, and Stanford's Code in Place
+- 🛠️ **I work across:** CAD → electronics → firmware → software → apps
+- 🤝 **Open to:** internships, research projects and team builds
+
+## 🎬 Highlights
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/hussainzia/yolo-robot-arm-sorter"><img src="https://raw.githubusercontent.com/hussainzia/yolo-robot-arm-sorter/main/docs/sorting_simulation.gif" alt="Robot arm sorting objects in simulation" /></a>
+      <br /><b><a href="https://github.com/hussainzia/yolo-robot-arm-sorter">YOLO Robot Arm Sorter</a></b>
+      <br /><sub>Sees objects, recognises them with YOLO and sorts them into bins</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/hussainzia/dual-axis-solar-tracker"><img src="https://raw.githubusercontent.com/hussainzia/dual-axis-solar-tracker/main/docs/solar_tracker_preview.png" alt="Dual-axis solar tracker 3D model" /></a>
+      <br /><b><a href="https://github.com/hussainzia/dual-axis-solar-tracker">Dual-Axis Solar Tracker</a></b>
+      <br /><sub>Four light sensors and two servos keep the panel facing the sun</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/hussainzia/arduino-robot-car-projects"><img src="https://raw.githubusercontent.com/hussainzia/arduino-robot-car-projects/main/images/robot_and_3d_model.jpg" alt="Robot car and its SolidWorks model" /></a>
+      <br /><b><a href="https://github.com/hussainzia/arduino-robot-car-projects">Robot Car Projects</a></b>
+      <br /><sub>14 builds on one chassis, including a YOLO person-follower</sub>
+    </td>
+  </tr>
+</table>
+
+## 🚀 Projects
+
+<details open>
+<summary><b>🦾 Robotics and AI</b></summary>
+<br />
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**YOLO Robot Arm Sorter**](https://github.com/hussainzia/yolo-robot-arm-sorter) | A USB camera and YOLO11n spot objects; inverse kinematics drives a 5-servo arm to sort cups, fruit and balls into bins | Python, YOLO, Arduino, CadQuery |
+| [**Robot Car Projects**](https://github.com/hussainzia/arduino-robot-car-projects) | 7 Arduino and 7 Raspberry Pi projects on one 4WD chassis: line following, obstacle avoiding, human and YOLO person following | C++, Python, Raspberry Pi, SolidWorks |
+| [**Arduino & ESP32 Robotics**](https://github.com/hussainzia/Arduino-ESP32-Robotics) | 30+ ready-to-upload robotics sketches: robot cars, robotic arms and ESP32 robots, with wiring tables | Arduino, ESP32, ESP8266 |
+| [**Robotics in MATLAB**](https://github.com/hussainzia/robotics-mechatronics-matlab) | DC motor models, PID control, arm kinematics and dynamics, trajectory planning and wheeled robots | MATLAB |
+
+</details>
+
+<details>
+<summary><b>⚡ Embedded systems and IoT</b></summary>
+<br />
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**Dual-Axis Solar Tracker**](https://github.com/hussainzia/dual-axis-solar-tracker) | 3D-printable tracker: four LDRs and an Arduino Nano drive pan and tilt servos, with a PC simulation that tests the logic | Arduino, C++, CadQuery, SolidWorks |
+| [**IoT Dashboard**](https://github.com/hussainzia/iot-dashboard-node-react-native) | Phone app and server to watch the solar tracker live and drive the robot car, with a built-in device simulator | Node.js, Express, WebSocket, React Native |
+| [**StreetGlow**](https://github.com/hussainzia/streetglow) | A simulated street of LDR lamps that solves the real transistor circuit, streamed live to two mobile apps | Node.js, React Native, Flutter, Docker |
+| [**Arduino & ESP32 IoT Automation**](https://github.com/hussainzia/Arduino-ESP32-IoT-Automation) | 52 sketches: sensor guides, ESP32 dashboards, smart home and everyday automation | Arduino, ESP32 |
+
+</details>
+
+<details>
+<summary><b>🏭 Automation and electronics</b></summary>
+<br />
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**Industrial Automation**](https://github.com/hussainzia/industrial-automation-plc-scada) | Notes and working code on PLCs, ladder logic, SCADA/HMI, Modbus, PWM and VFDs | PLC, SCADA, Modbus |
+| [**Automatic Street Light**](https://github.com/hussainzia/automatic-street-light-multisim) | LDR and 2N2222A transistor switch that lights up in the dark, designed for a Bahria lab | NI Multisim |
+
+</details>
+
+<details>
+<summary><b>💻 Software and web</b></summary>
+<br />
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**Track Mate**](https://github.com/hussainzia/track-mate) | Student task and progress tracker, my final project for Stanford's Code in Place | Python, tkinter |
+| [**Python Mini Projects**](https://github.com/hussainzia/python-mini-projects) | 8 PIAIC notebooks you can run in Colab, from Mad Libs to a data explorer | Python, pandas, matplotlib |
+| [**Portfolio Website**](https://github.com/hussainzia/hussainzia.github.io) | My personal site with focus areas, projects and a digital business card. [Visit](https://hussainzia.github.io/) | HTML, CSS, JavaScript |
+| [**Aptech Coursework**](https://github.com/hussainzia/aptech-coursework) | Web projects including the Star Classes academy site and a Rock Paper Scissors game | HTML, CSS, Bootstrap, JavaScript, PHP |
+
+</details>
+
+## 🛠️ Toolkit
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,html,css,bootstrap,php,cs,dotnet&perline=8" alt="Python, JavaScript, HTML, CSS, Bootstrap, PHP, C#, .NET" />
-  </a>
-  <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,tensorflow,powershell,git,github,vscode&perline=8" alt="MySQL, TensorFlow, PowerShell, Git, GitHub, VS Code" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,cpp,c,py,matlab,tensorflow&perline=7" alt="Arduino, Raspberry Pi, C++, C, Python, MATLAB, TensorFlow" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=nodejs,react,flutter,docker,js,html,css&perline=7" alt="Node.js, React Native, Flutter, Docker, JavaScript, HTML, CSS" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=bootstrap,php,cs,mysql,git,github,vscode&perline=7" alt="Bootstrap, PHP, C#, MySQL, Git, GitHub, VS Code" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva" />
+  <img src="https://img.shields.io/badge/ESP32-0B1B3D?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32" />
+  <img src="https://img.shields.io/badge/YOLO-0B1B3D?style=for-the-badge" alt="YOLO" />
+  <img src="https://img.shields.io/badge/SolidWorks-0B1B3D?style=for-the-badge&logo=dassaultsystemes&logoColor=27C6FF" alt="SolidWorks" />
+  <img src="https://img.shields.io/badge/CadQuery-0B1B3D?style=for-the-badge" alt="CadQuery" />
+  <img src="https://img.shields.io/badge/NI_Multisim-0B1B3D?style=for-the-badge" alt="NI Multisim" />
+  <img src="https://img.shields.io/badge/PLC_%26_SCADA-0B1B3D?style=for-the-badge" alt="PLC and SCADA" />
+  <img src="https://img.shields.io/badge/Jupyter-0B1B3D?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter" />
 </p>
 
-## 🚀 Featured Projects
-
-| Project | What it is | Built with |
-|---------|------------|------------|
-| 🌐 [**Portfolio Website**](https://github.com/hussainzia/hussainzia.github.io) | My personal site: focus areas, projects and a digital business card. [**Visit**](https://hussainzia.github.io/) | HTML, CSS, JavaScript, SVG |
-| 🐍 [**Python Mini Projects**](https://github.com/hussainzia/python-mini-projects) | 8 Python mini-projects (Hangman, Password Generator, Data Explorer and more) that run in Google Colab | Python, pandas, matplotlib |
-| ⭐ [**Star Classes Website**](https://github.com/hussainzia/aptech-coursework/tree/main/Aptech/E-Project%20Star%20Classes/Project) | Responsive website for a coaching academy: courses, faculty, contact form and map. [**Live demo**](https://hussainzia.github.io/aptech-coursework/Aptech/E-Project%20Star%20Classes/Project/) | HTML, CSS, Bootstrap 5 |
-| ✊ [**Rock Paper Scissors**](https://github.com/hussainzia/aptech-coursework/tree/main/Aptech/js/rock%2Cpaper%2Csciessor) | Browser game with a scoreboard and animated results | HTML, CSS, JavaScript |
-| 📚 [**Coursework Archive**](https://github.com/hussainzia/aptech-coursework) | Everything from my Aptech course: HTML, CSS, JavaScript, Bootstrap, PHP and Dart | Web stack |
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hussainzia&theme=tokyonight" alt="GitHub profile summary" width="100%" />
-</p>
+## 📊 GitHub stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hussainzia&theme=tokyonight" alt="GitHub stats" height="165" />
@@ -74,16 +126,9 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=hussainzia&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=hussainzia&theme=tokyonight&hide_border=true&ring=27C6FF&fire=1E8BFF&currStreakLabel=27C6FF" alt="GitHub streak" />
 </p>
 
-## ✍️ Random Dev Quote
+---
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
-</p>
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" alt="" />
-</p>
+<p align="center"><i>Engineering a smarter tomorrow.</i></p>
