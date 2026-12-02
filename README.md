@@ -26,6 +26,8 @@ I'm a mechatronics engineering student at **Bahria University, Karachi**. I buil
 
 ## 🎬 Highlights
 
+> 🕹️ **Try it live:** on [my website](https://hussainzia.github.io/) you can steer a robot arm and pick up blocks, or drag the sun and watch my solar tracker follow it.
+
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
