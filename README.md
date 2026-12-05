@@ -17,7 +17,7 @@
 
 ## 🤖 About me
 
-I'm a mechatronics engineering student at **Bahria University, Karachi**. I build machines that sense, think and move: robot arms that see with a camera, robot cars, solar trackers and smart IoT systems, from the CAD model and circuit to the firmware and the phone app that controls them.
+I'm a mechatronics engineering student at **Bahria University, Karachi**. I build machines that sense, think and move: robot arms that see with a camera, robot cars, solar trackers and smart IoT systems, from the CAD model and circuit to the firmware and the phone app that controls them. Lately I've been working on embedded diagnostics and EV battery management firmware for STM32.
 
 - ⚙️ **Focus:** robotics, intelligent automation and embedded systems
 - 🧠 **Learning:** modern AI with Python at PIAIC, web development at Aptech, and Stanford's Code in Place
@@ -51,6 +51,18 @@ I'm a mechatronics engineering student at **Bahria University, Karachi**. I buil
 ## 🚀 Projects
 
 <details open>
+<summary><b>🔋 Embedded, automotive and research</b></summary>
+<br />
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**EmbedTrace**](https://github.com/hussainzia/EmbedTrace) | A black box for microcontrollers: keeps 64 samples around a fault in 512 bytes and explains the cause. In 5,500 simulated runs it diagnosed 87.5% correctly, against 92.8% for a logger using 16 times the memory. [Live demo](https://hussainzia.github.io/EmbedTrace/dashboard/) | C, STM32, Python, UART/SPI/I2C |
+| [**VoltGuard EV BMS**](https://github.com/hussainzia/VoltGuard-EV-BMS) | Battery management firmware for a 96-cell EV pack that detects internal short circuits early, with a Verilog safety monitor synthesised to SkyWater 130 nm. Simulation-tested | C11, STM32, CAN, Verilog |
+| [**FindMyStuff**](https://github.com/hussainzia/FindMyStuff-AI) | Remembers where things are in a room from a camera feed and answers "where are my keys?", fully offline | Python, YOLO, FastAPI, React, SQLite |
+
+</details>
+
+<details>
 <summary><b>🦾 Robotics and AI</b></summary>
 <br />
 
