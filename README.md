@@ -20,12 +20,12 @@
 ---
 
 > [!TIP]
-> **🟢 I'm available for internships and research projects** in robotics, ROS 2, embedded systems, AI vision and simulation.
+> **🟢 I'm available for internships and research projects** in robotics, ROS 2, embedded systems, AI vision, simulation and quantum control.
 > Reach me at **[hussainzia1847h@gmail.com](mailto:hussainzia1847h@gmail.com?subject=Internship%20%2F%20research%20opportunity)** or on **[LinkedIn](https://www.linkedin.com/in/hussain-zia-24470a265)**.
 
 ## 🤖 About me
 
-I'm a mechatronics engineering student at **Bahria University, Karachi**. I build machines that sense, think and move: robot arms that see with a camera, robot cars, solar trackers and smart IoT systems, from the CAD model and circuit to the firmware and the phone app that controls them. Lately I've been working on embedded diagnostics, EV battery management firmware for STM32, ROS 2 robots and simulators.
+I'm a mechatronics engineering student at **Bahria University, Karachi**. I build machines that sense, think and move: robot arms that see with a camera, robot cars, solar trackers and smart IoT systems, from the CAD model and circuit to the firmware and the phone app that controls them. Lately I've been working on embedded diagnostics, EV battery management firmware for STM32, ROS 2 robots, simulators and a research study on quantum control of superconducting qubits.
 
 - ⚙️ **Focus:** robotics and ROS 2, intelligent automation and embedded systems
 - 🧠 **Learning:** modern AI with Python at PIAIC, web development at Aptech, and Stanford's Code in Place
@@ -71,11 +71,12 @@ I'm a mechatronics engineering student at **Bahria University, Karachi**. I buil
 ## 🚀 Projects
 
 <details open>
-<summary><b>🆕 Latest: ROS 2 and simulation</b></summary>
+<summary><b>🆕 Latest: quantum computing, ROS 2 and simulation</b></summary>
 <br />
 
 | Project | What it does | Built with |
 |---|---|---|
+| [**Fast, Robust Qubit Gates**](https://github.com/hussainzia/qubit-pulse-control) | Research study of pulse-level control on a superconducting transmon qubit: Gaussian vs DRAG vs GRAPE optimal control with leakage, decoherence and calibration errors. GRAPE reaches exact X gates from 4.5 ns; robust GRAPE is 15–500× more tolerant to drift for gates of 12 ns and longer. Paper-style report, 16 physics tests | Python, NumPy, SciPy, optimal control |
 | [**Airband**](https://github.com/hussainzia/airband-vhf-radio-sim) | VHF air traffic control radio simulator: fly an IFR departure using only the radio (ATIS, clearance, taxi, takeoff, handoffs). Line-of-sight propagation, 8.33 kHz channels, ATC that checks your readbacks, blocked transmissions. [Play it](https://hussainzia.github.io/airband-vhf-radio-sim/) | JavaScript, Web Audio, Canvas, Node test |
 | [**Turtle Mandala**](https://github.com/hussainzia/turtle-mandala) | ROS 2 package where several turtlesim turtles draw neon mandalas together, each steering its path with closed-loop pure-pursuit control. CI on Humble and Jazzy | Python, ROS 2, rclpy |
 
