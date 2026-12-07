@@ -9,20 +9,28 @@
 </p>
 
 <p align="center">
+  <a href="mailto:hussainzia1847h@gmail.com?subject=Internship%20%2F%20research%20opportunity"><img src="https://img.shields.io/badge/%F0%9F%9F%A2_Available_for-internships_%26_research_projects-22C55E?style=for-the-badge" alt="Available for internships and research projects" /></a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=hussainzia&label=Profile%20views&color=1E8BFF&style=flat" alt="Profile views" />
   <a href="https://github.com/hussainzia?tab=followers"><img src="https://img.shields.io/github/followers/hussainzia?label=Followers&style=flat&color=1E8BFF" alt="Followers" /></a>
 </p>
 
 ---
 
+> [!TIP]
+> **🟢 I'm available for internships and research projects** in robotics, ROS 2, embedded systems, AI vision and simulation.
+> Reach me at **[hussainzia1847h@gmail.com](mailto:hussainzia1847h@gmail.com?subject=Internship%20%2F%20research%20opportunity)** or on **[LinkedIn](https://www.linkedin.com/in/hussain-zia-24470a265)**.
+
 ## 🤖 About me
 
-I'm a mechatronics engineering student at **Bahria University, Karachi**. I build machines that sense, think and move: robot arms that see with a camera, robot cars, solar trackers and smart IoT systems, from the CAD model and circuit to the firmware and the phone app that controls them. Lately I've been working on embedded diagnostics and EV battery management firmware for STM32.
+I'm a mechatronics engineering student at **Bahria University, Karachi**. I build machines that sense, think and move: robot arms that see with a camera, robot cars, solar trackers and smart IoT systems, from the CAD model and circuit to the firmware and the phone app that controls them. Lately I've been working on embedded diagnostics, EV battery management firmware for STM32, ROS 2 robots and simulators.
 
-- ⚙️ **Focus:** robotics, intelligent automation and embedded systems
+- ⚙️ **Focus:** robotics and ROS 2, intelligent automation and embedded systems
 - 🧠 **Learning:** modern AI with Python at PIAIC, web development at Aptech, and Stanford's Code in Place
 - 🛠️ **I work across:** CAD → electronics → firmware → software → apps
-- 🤝 **Open to:** internships, research projects and team builds
+- 🤝 **Available for:** internships and research projects (and team builds)
 
 ## 🎬 Highlights
 
@@ -46,11 +54,34 @@ I'm a mechatronics engineering student at **Bahria University, Karachi**. I buil
       <br /><sub>14 builds on one chassis, including a YOLO person-follower</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center" valign="top" colspan="2">
+      <a href="https://hussainzia.github.io/airband-vhf-radio-sim/"><img src="https://raw.githubusercontent.com/hussainzia/airband-vhf-radio-sim/main/docs/climb.png" alt="Airband VHF radio simulator: map with radio coverage rings and a COM1 radio panel" /></a>
+      <br /><b><a href="https://github.com/hussainzia/airband-vhf-radio-sim">Airband: VHF ATC Radio Simulator</a></b> · <a href="https://hussainzia.github.io/airband-vhf-radio-sim/">▶ play it</a>
+      <br /><sub>Fly an IFR departure using only the radio, with line-of-sight propagation and readback checking</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/hussainzia/turtle-mandala"><img src="https://raw.githubusercontent.com/hussainzia/turtle-mandala/main/docs/lotus.gif" alt="turtlesim turtles drawing a mandala" /></a>
+      <br /><b><a href="https://github.com/hussainzia/turtle-mandala">Turtle Mandala (ROS 2)</a></b>
+      <br /><sub>Turtles draw neon mandalas with closed-loop pure-pursuit control</sub>
+    </td>
+  </tr>
 </table>
 
 ## 🚀 Projects
 
 <details open>
+<summary><b>🆕 Latest: ROS 2 and simulation</b></summary>
+<br />
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**Airband**](https://github.com/hussainzia/airband-vhf-radio-sim) | VHF air traffic control radio simulator: fly an IFR departure using only the radio (ATIS, clearance, taxi, takeoff, handoffs). Line-of-sight propagation, 8.33 kHz channels, ATC that checks your readbacks, blocked transmissions. [Play it](https://hussainzia.github.io/airband-vhf-radio-sim/) | JavaScript, Web Audio, Canvas, Node test |
+| [**Turtle Mandala**](https://github.com/hussainzia/turtle-mandala) | ROS 2 package where several turtlesim turtles draw neon mandalas together, each steering its path with closed-loop pure-pursuit control. CI on Humble and Jazzy | Python, ROS 2, rclpy |
+
+</details>
+
+<details>
 <summary><b>🔋 Embedded, automotive and research</b></summary>
 <br />
 
@@ -107,7 +138,7 @@ I'm a mechatronics engineering student at **Bahria University, Karachi**. I buil
 |---|---|---|
 | [**Track Mate**](https://github.com/hussainzia/track-mate) | Student task and progress tracker, my final project for Stanford's Code in Place | Python, tkinter |
 | [**Python Mini Projects**](https://github.com/hussainzia/python-mini-projects) | 8 PIAIC notebooks you can run in Colab, from Mad Libs to a data explorer | Python, pandas, matplotlib |
-| [**Portfolio Website**](https://github.com/hussainzia/hussainzia.github.io) | My personal site with focus areas, projects and a digital business card. [Visit](https://hussainzia.github.io/) | HTML, CSS, JavaScript |
+| [**Portfolio Website**](https://github.com/hussainzia/hussainzia.github.io) | My personal site with my availability, focus areas, projects, an interactive robot arm and a digital business card. [Visit](https://hussainzia.github.io/) | HTML, CSS, JavaScript |
 | [**Aptech Coursework**](https://github.com/hussainzia/aptech-coursework) | Web projects including the Star Classes academy site and a Rock Paper Scissors game | HTML, CSS, Bootstrap, JavaScript, PHP |
 
 </details>
@@ -123,6 +154,7 @@ I'm a mechatronics engineering student at **Bahria University, Karachi**. I buil
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/ROS_2-0B1B3D?style=for-the-badge&logo=ros&logoColor=22D3EE" alt="ROS 2" />
   <img src="https://img.shields.io/badge/ESP32-0B1B3D?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32" />
   <img src="https://img.shields.io/badge/YOLO-0B1B3D?style=for-the-badge" alt="YOLO" />
   <img src="https://img.shields.io/badge/SolidWorks-0B1B3D?style=for-the-badge&logo=dassaultsystemes&logoColor=27C6FF" alt="SolidWorks" />
@@ -144,5 +176,7 @@ I'm a mechatronics engineering student at **Bahria University, Karachi**. I buil
 </p>
 
 ---
+
+<p align="center"><b>🟢 Available for internships and research projects:</b> <a href="mailto:hussainzia1847h@gmail.com">hussainzia1847h@gmail.com</a></p>
 
 <p align="center"><i>Engineering a smarter tomorrow.</i></p>
