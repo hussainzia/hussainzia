@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:hussainzia1847h@gmail.com?subject=Internship%20%2F%20research%20opportunity"><img src="https://img.shields.io/badge/%F0%9F%9F%A2_Available_for-internships_%26_research_projects-22C55E?style=for-the-badge" alt="Available for internships and research projects" /></a>
+  <a href="mailto:hussainzia1847h@gmail.com?subject=Research%20project%20%2F%20exchange%20program%20opportunity"><img src="https://img.shields.io/badge/%F0%9F%9F%A2_Seeking-research_projects_%26_an_exchange_program-22C55E?style=for-the-badge" alt="Seeking research projects and an international exchange program" /></a>
 </p>
 
 <p align="center">
@@ -20,17 +20,21 @@
 ---
 
 > [!TIP]
-> **🟢 I'm available for internships and research projects** in robotics, ROS 2, embedded systems, AI vision, simulation and quantum control.
-> Reach me at **[hussainzia1847h@gmail.com](mailto:hussainzia1847h@gmail.com?subject=Internship%20%2F%20research%20opportunity)** or on **[LinkedIn](https://www.linkedin.com/in/hussain-zia-24470a265)**.
+> **🟢 Seeking research projects and an international exchange program**
+>
+> I am an undergraduate Mechatronics Engineering student at Bahria University, Karachi, and I am actively seeking opportunities to contribute to research projects in robotics, ROS 2, embedded systems, AI vision, machine learning, optimisation and quantum control. I am also seeking a place in an **international exchange program for bachelor's students** (one or two semesters, through a university partnership or a funded mobility or scholarship program), where I can study in an established research environment and a new academic culture. I remain open to internships.
+>
+> Reach me at **[hussainzia1847h@gmail.com](mailto:hussainzia1847h@gmail.com?subject=Research%20project%20%2F%20exchange%20program%20opportunity)** or on **[LinkedIn](https://www.linkedin.com/in/hussain-zia-24470a265)**.
 
 ## 🤖 About me
 
-I'm a mechatronics engineering student at **Bahria University, Karachi**. I build machines that sense, think and move: robot arms that see with a camera, robot cars, solar trackers and smart IoT systems, from the CAD model and circuit to the firmware and the phone app that controls them. Lately I've been working on embedded diagnostics, EV battery management firmware for STM32, ROS 2 robots, simulators and a research study on quantum control of superconducting qubits.
+I'm a mechatronics engineering student at **Bahria University, Karachi**. I build machines that sense, think and move: robot arms that see with a camera, robot cars, solar trackers and smart IoT systems, from the CAD model and circuit to the firmware and the phone app that controls them. Lately I've been working on embedded diagnostics, EV battery management firmware for STM32, ROS 2 robots, simulators, a research study on quantum control of superconducting qubits, battery remaining-life prognostics, EV fleet charging optimisation and portfolio risk modelling.
 
 - ⚙️ **Focus:** robotics and ROS 2, intelligent automation and embedded systems
 - 🧠 **Learning:** modern AI with Python at PIAIC, web development at Aptech, and Stanford's Code in Place
 - 🛠️ **I work across:** CAD → electronics → firmware → software → apps
-- 🤝 **Available for:** internships and research projects (and team builds)
+- 🎓 **Seeking:** research projects and an international exchange program for bachelor's students
+- 🤝 **Also open to:** internships and team builds
 
 ## 🎬 Highlights
 
@@ -71,7 +75,21 @@ I'm a mechatronics engineering student at **Bahria University, Karachi**. I buil
 ## 🚀 Projects
 
 <details open>
-<summary><b>🆕 Latest: quantum computing, ROS 2 and simulation</b></summary>
+<summary><b>🆕 Latest: research, machine learning, optimisation and AI</b></summary>
+<br />
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**Battery Health & Remaining-Life Prognostics**](https://github.com/hussainzia/battery-rul-prognostics) | Reproducible study on NASA's Li-ion aging data, scored only on cells the model has never seen. Ridge regression on relative health indicators estimates state of health within 35 mAh (about 2%) with conformal intervals; a particle filter with a fleet-informed prior predicts end of life within 14 cycles on average (70 for an LSTM ensemble) | Python, scikit-learn, PyTorch, particle filter |
+| [**EV Fleet Charging Optimizer**](https://github.com/hussainzia/ev-fleet-charging-optimizer) | LP/MILP charging schedules for a 40-van depot: 47% cheaper than plug-in-and-charge and 21% cheaper than a deadline-first heuristic, within a 200 kW grid limit and with every van fully charged | Python, OR-Tools, pandas |
+| [**Portfolio Risk Engine**](https://github.com/hussainzia/portfolio-risk-engine) | Six VaR and Expected Shortfall models plus Monte Carlo, backtested over 2,055 out-of-sample days including 2008 with Kupiec and Christoffersen tests. GARCH(1,1)-t passes all tests; the normal model breaches 48 times against 20.6 expected | Python, arch (GARCH), SciPy |
+| [**Real-Time Object Detection**](https://github.com/hussainzia/real-time-object-detection) | Detection, segmentation and pose with YOLO11: tracking, zone and line counting, alerts, privacy blur and a CSV event log | Python, YOLO11, OpenCV, ByteTrack |
+| [**Atlas AI Stack**](https://github.com/hussainzia/atlas-ai-stack) | LLM gateway (budgets, rate limits, provider failover), hybrid RAG with verified citations, and a Mentor agent that teaches agent engineering. Runs offline with a mock model; traced in Grafana and Jaeger | Python, FastAPI, Redis, Qdrant, Docker |
+
+</details>
+
+<details>
+<summary><b>⚛️ Quantum computing, ROS 2 and simulation</b></summary>
 <br />
 
 | Project | What it does | Built with |
@@ -139,7 +157,7 @@ I'm a mechatronics engineering student at **Bahria University, Karachi**. I buil
 |---|---|---|
 | [**Track Mate**](https://github.com/hussainzia/track-mate) | Student task and progress tracker, my final project for Stanford's Code in Place | Python, tkinter |
 | [**Python Mini Projects**](https://github.com/hussainzia/python-mini-projects) | 8 PIAIC notebooks you can run in Colab, from Mad Libs to a data explorer | Python, pandas, matplotlib |
-| [**Portfolio Website**](https://github.com/hussainzia/hussainzia.github.io) | My personal site with my availability, focus areas, projects, an interactive robot arm and a digital business card. [Visit](https://hussainzia.github.io/) | HTML, CSS, JavaScript |
+| [**Portfolio Website**](https://github.com/hussainzia/hussainzia.github.io) | My personal site with the opportunities I'm seeking, focus areas, projects, an interactive robot arm and a digital business card. [Visit](https://hussainzia.github.io/) | HTML, CSS, JavaScript |
 | [**Aptech Coursework**](https://github.com/hussainzia/aptech-coursework) | Web projects including the Star Classes academy site and a Rock Paper Scissors game | HTML, CSS, Bootstrap, JavaScript, PHP |
 
 </details>
@@ -178,6 +196,6 @@ I'm a mechatronics engineering student at **Bahria University, Karachi**. I buil
 
 ---
 
-<p align="center"><b>🟢 Available for internships and research projects:</b> <a href="mailto:hussainzia1847h@gmail.com">hussainzia1847h@gmail.com</a></p>
+<p align="center"><b>🟢 Seeking research projects and an international exchange program (bachelor's):</b> <a href="mailto:hussainzia1847h@gmail.com">hussainzia1847h@gmail.com</a></p>
 
 <p align="center"><i>Engineering a smarter tomorrow.</i></p>
